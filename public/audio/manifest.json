@@ -1,0 +1,1275 @@
+{
+  "schema_version": 1,
+  "word_count": 105,
+  "voice_count": 5,
+  "audio_file_count": 525,
+  "voices": [
+    "Fola",
+    "Daro",
+    "Sola",
+    "Cruz",
+    "Milo"
+  ],
+  "words": [
+    {
+      "id": "peek",
+      "word": "Peek",
+      "order": 1,
+      "files": {
+        "Fola": "/audio/fola/peek.wav",
+        "Daro": "/audio/daro/peek.wav",
+        "Sola": "/audio/sola/peek.wav",
+        "Cruz": "/audio/cruz/peek.wav",
+        "Milo": "/audio/milo/peek.wav"
+      }
+    },
+    {
+      "id": "bad",
+      "word": "Bad",
+      "order": 2,
+      "files": {
+        "Fola": "/audio/fola/bad.wav",
+        "Daro": "/audio/daro/bad.wav",
+        "Sola": "/audio/sola/bad.wav",
+        "Cruz": "/audio/cruz/bad.wav",
+        "Milo": "/audio/milo/bad.wav"
+      }
+    },
+    {
+      "id": "boot",
+      "word": "Boot",
+      "order": 3,
+      "files": {
+        "Fola": "/audio/fola/boot.wav",
+        "Daro": "/audio/daro/boot.wav",
+        "Sola": "/audio/sola/boot.wav",
+        "Cruz": "/audio/cruz/boot.wav",
+        "Milo": "/audio/milo/boot.wav"
+      }
+    },
+    {
+      "id": "whod",
+      "word": "Who'd",
+      "order": 4,
+      "files": {
+        "Fola": "/audio/fola/whod.wav",
+        "Daro": "/audio/daro/whod.wav",
+        "Sola": "/audio/sola/whod.wav",
+        "Cruz": "/audio/cruz/whod.wav",
+        "Milo": "/audio/milo/whod.wav"
+      }
+    },
+    {
+      "id": "feet",
+      "word": "Feet",
+      "order": 5,
+      "files": {
+        "Fola": "/audio/fola/feet.wav",
+        "Daro": "/audio/daro/feet.wav",
+        "Sola": "/audio/sola/feet.wav",
+        "Cruz": "/audio/cruz/feet.wav",
+        "Milo": "/audio/milo/feet.wav"
+      }
+    },
+    {
+      "id": "bet",
+      "word": "Bet",
+      "order": 6,
+      "files": {
+        "Fola": "/audio/fola/bet.wav",
+        "Daro": "/audio/daro/bet.wav",
+        "Sola": "/audio/sola/bet.wav",
+        "Cruz": "/audio/cruz/bet.wav",
+        "Milo": "/audio/milo/bet.wav"
+      }
+    },
+    {
+      "id": "shoot",
+      "word": "Shoot",
+      "order": 7,
+      "files": {
+        "Fola": "/audio/fola/shoot.wav",
+        "Daro": "/audio/daro/shoot.wav",
+        "Sola": "/audio/sola/shoot.wav",
+        "Cruz": "/audio/cruz/shoot.wav",
+        "Milo": "/audio/milo/shoot.wav"
+      }
+    },
+    {
+      "id": "green",
+      "word": "Green",
+      "order": 8,
+      "files": {
+        "Fola": "/audio/fola/green.wav",
+        "Daro": "/audio/daro/green.wav",
+        "Sola": "/audio/sola/green.wav",
+        "Cruz": "/audio/cruz/green.wav",
+        "Milo": "/audio/milo/green.wav"
+      }
+    },
+    {
+      "id": "pat",
+      "word": "Pat",
+      "order": 9,
+      "files": {
+        "Fola": "/audio/fola/pat.wav",
+        "Daro": "/audio/daro/pat.wav",
+        "Sola": "/audio/sola/pat.wav",
+        "Cruz": "/audio/cruz/pat.wav",
+        "Milo": "/audio/milo/pat.wav"
+      }
+    },
+    {
+      "id": "pen",
+      "word": "Pen",
+      "order": 10,
+      "files": {
+        "Fola": "/audio/fola/pen.wav",
+        "Daro": "/audio/daro/pen.wav",
+        "Sola": "/audio/sola/pen.wav",
+        "Cruz": "/audio/cruz/pen.wav",
+        "Milo": "/audio/milo/pen.wav"
+      }
+    },
+    {
+      "id": "did",
+      "word": "Did",
+      "order": 11,
+      "files": {
+        "Fola": "/audio/fola/did.wav",
+        "Daro": "/audio/daro/did.wav",
+        "Sola": "/audio/sola/did.wav",
+        "Cruz": "/audio/cruz/did.wav",
+        "Milo": "/audio/milo/did.wav"
+      }
+    },
+    {
+      "id": "foot",
+      "word": "Foot",
+      "order": 12,
+      "files": {
+        "Fola": "/audio/fola/foot.wav",
+        "Daro": "/audio/daro/foot.wav",
+        "Sola": "/audio/sola/foot.wav",
+        "Cruz": "/audio/cruz/foot.wav",
+        "Milo": "/audio/milo/foot.wav"
+      }
+    },
+    {
+      "id": "bag",
+      "word": "Bag",
+      "order": 13,
+      "files": {
+        "Fola": "/audio/fola/bag.wav",
+        "Daro": "/audio/daro/bag.wav",
+        "Sola": "/audio/sola/bag.wav",
+        "Cruz": "/audio/cruz/bag.wav",
+        "Milo": "/audio/milo/bag.wav"
+      }
+    },
+    {
+      "id": "bean",
+      "word": "Bean",
+      "order": 14,
+      "files": {
+        "Fola": "/audio/fola/bean.wav",
+        "Daro": "/audio/daro/bean.wav",
+        "Sola": "/audio/sola/bean.wav",
+        "Cruz": "/audio/cruz/bean.wav",
+        "Milo": "/audio/milo/bean.wav"
+      }
+    },
+    {
+      "id": "but",
+      "word": "But",
+      "order": 15,
+      "files": {
+        "Fola": "/audio/fola/but.wav",
+        "Daro": "/audio/daro/but.wav",
+        "Sola": "/audio/sola/but.wav",
+        "Cruz": "/audio/cruz/but.wav",
+        "Milo": "/audio/milo/but.wav"
+      }
+    },
+    {
+      "id": "seat",
+      "word": "Seat",
+      "order": 16,
+      "files": {
+        "Fola": "/audio/fola/seat.wav",
+        "Daro": "/audio/daro/seat.wav",
+        "Sola": "/audio/sola/seat.wav",
+        "Cruz": "/audio/cruz/seat.wav",
+        "Milo": "/audio/milo/seat.wav"
+      }
+    },
+    {
+      "id": "hut",
+      "word": "Hut",
+      "order": 17,
+      "files": {
+        "Fola": "/audio/fola/hut.wav",
+        "Daro": "/audio/daro/hut.wav",
+        "Sola": "/audio/sola/hut.wav",
+        "Cruz": "/audio/cruz/hut.wav",
+        "Milo": "/audio/milo/hut.wav"
+      }
+    },
+    {
+      "id": "bed",
+      "word": "Bed",
+      "order": 18,
+      "files": {
+        "Fola": "/audio/fola/bed.wav",
+        "Daro": "/audio/daro/bed.wav",
+        "Sola": "/audio/sola/bed.wav",
+        "Cruz": "/audio/cruz/bed.wav",
+        "Milo": "/audio/milo/bed.wav"
+      }
+    },
+    {
+      "id": "men",
+      "word": "Men",
+      "order": 19,
+      "files": {
+        "Fola": "/audio/fola/men.wav",
+        "Daro": "/audio/daro/men.wav",
+        "Sola": "/audio/sola/men.wav",
+        "Cruz": "/audio/cruz/men.wav",
+        "Milo": "/audio/milo/men.wav"
+      }
+    },
+    {
+      "id": "stud",
+      "word": "Stud",
+      "order": 20,
+      "files": {
+        "Fola": "/audio/fola/stud.wav",
+        "Daro": "/audio/daro/stud.wav",
+        "Sola": "/audio/sola/stud.wav",
+        "Cruz": "/audio/cruz/stud.wav",
+        "Milo": "/audio/milo/stud.wav"
+      }
+    },
+    {
+      "id": "tin",
+      "word": "Tin",
+      "order": 21,
+      "files": {
+        "Fola": "/audio/fola/tin.wav",
+        "Daro": "/audio/daro/tin.wav",
+        "Sola": "/audio/sola/tin.wav",
+        "Cruz": "/audio/cruz/tin.wav",
+        "Milo": "/audio/milo/tin.wav"
+      }
+    },
+    {
+      "id": "grin",
+      "word": "Grin",
+      "order": 22,
+      "files": {
+        "Fola": "/audio/fola/grin.wav",
+        "Daro": "/audio/daro/grin.wav",
+        "Sola": "/audio/sola/grin.wav",
+        "Cruz": "/audio/cruz/grin.wav",
+        "Milo": "/audio/milo/grin.wav"
+      }
+    },
+    {
+      "id": "buck",
+      "word": "Buck",
+      "order": 23,
+      "files": {
+        "Fola": "/audio/fola/buck.wav",
+        "Daro": "/audio/daro/buck.wav",
+        "Sola": "/audio/sola/buck.wav",
+        "Cruz": "/audio/cruz/buck.wav",
+        "Milo": "/audio/milo/buck.wav"
+      }
+    },
+    {
+      "id": "tan",
+      "word": "Tan",
+      "order": 24,
+      "files": {
+        "Fola": "/audio/fola/tan.wav",
+        "Daro": "/audio/daro/tan.wav",
+        "Sola": "/audio/sola/tan.wav",
+        "Cruz": "/audio/cruz/tan.wav",
+        "Milo": "/audio/milo/tan.wav"
+      }
+    },
+    {
+      "id": "bid",
+      "word": "Bid",
+      "order": 25,
+      "files": {
+        "Fola": "/audio/fola/bid.wav",
+        "Daro": "/audio/daro/bid.wav",
+        "Sola": "/audio/sola/bid.wav",
+        "Cruz": "/audio/cruz/bid.wav",
+        "Milo": "/audio/milo/bid.wav"
+      }
+    },
+    {
+      "id": "ten",
+      "word": "Ten",
+      "order": 26,
+      "files": {
+        "Fola": "/audio/fola/ten.wav",
+        "Daro": "/audio/daro/ten.wav",
+        "Sola": "/audio/sola/ten.wav",
+        "Cruz": "/audio/cruz/ten.wav",
+        "Milo": "/audio/milo/ten.wav"
+      }
+    },
+    {
+      "id": "rook",
+      "word": "Rook",
+      "order": 27,
+      "files": {
+        "Fola": "/audio/fola/rook.wav",
+        "Daro": "/audio/daro/rook.wav",
+        "Sola": "/audio/sola/rook.wav",
+        "Cruz": "/audio/cruz/rook.wav",
+        "Milo": "/audio/milo/rook.wav"
+      }
+    },
+    {
+      "id": "set",
+      "word": "Set",
+      "order": 28,
+      "files": {
+        "Fola": "/audio/fola/set.wav",
+        "Daro": "/audio/daro/set.wav",
+        "Sola": "/audio/sola/set.wav",
+        "Cruz": "/audio/cruz/set.wav",
+        "Milo": "/audio/milo/set.wav"
+      }
+    },
+    {
+      "id": "mood",
+      "word": "Mood",
+      "order": 29,
+      "files": {
+        "Fola": "/audio/fola/mood.wav",
+        "Daro": "/audio/daro/mood.wav",
+        "Sola": "/audio/sola/mood.wav",
+        "Cruz": "/audio/cruz/mood.wav",
+        "Milo": "/audio/milo/mood.wav"
+      }
+    },
+    {
+      "id": "read",
+      "word": "Read",
+      "order": 30,
+      "files": {
+        "Fola": "/audio/fola/read.wav",
+        "Daro": "/audio/daro/read.wav",
+        "Sola": "/audio/sola/read.wav",
+        "Cruz": "/audio/cruz/read.wav",
+        "Milo": "/audio/milo/read.wav"
+      }
+    },
+    {
+      "id": "putt",
+      "word": "Putt",
+      "order": 31,
+      "files": {
+        "Fola": "/audio/fola/putt.wav",
+        "Daro": "/audio/daro/putt.wav",
+        "Sola": "/audio/sola/putt.wav",
+        "Cruz": "/audio/cruz/putt.wav",
+        "Milo": "/audio/milo/putt.wav"
+      }
+    },
+    {
+      "id": "peck",
+      "word": "Peck",
+      "order": 32,
+      "files": {
+        "Fola": "/audio/fola/peck.wav",
+        "Daro": "/audio/daro/peck.wav",
+        "Sola": "/audio/sola/peck.wav",
+        "Cruz": "/audio/cruz/peck.wav",
+        "Milo": "/audio/milo/peck.wav"
+      }
+    },
+    {
+      "id": "fit",
+      "word": "Fit",
+      "order": 33,
+      "files": {
+        "Fola": "/audio/fola/fit.wav",
+        "Daro": "/audio/daro/fit.wav",
+        "Sola": "/audio/sola/fit.wav",
+        "Cruz": "/audio/cruz/fit.wav",
+        "Milo": "/audio/milo/fit.wav"
+      }
+    },
+    {
+      "id": "bat",
+      "word": "Bat",
+      "order": 34,
+      "files": {
+        "Fola": "/audio/fola/bat.wav",
+        "Daro": "/audio/daro/bat.wav",
+        "Sola": "/audio/sola/bat.wav",
+        "Cruz": "/audio/cruz/bat.wav",
+        "Milo": "/audio/milo/bat.wav"
+      }
+    },
+    {
+      "id": "took",
+      "word": "Took",
+      "order": 35,
+      "files": {
+        "Fola": "/audio/fola/took.wav",
+        "Daro": "/audio/daro/took.wav",
+        "Sola": "/audio/sola/took.wav",
+        "Cruz": "/audio/cruz/took.wav",
+        "Milo": "/audio/milo/took.wav"
+      }
+    },
+    {
+      "id": "sheep",
+      "word": "Sheep",
+      "order": 36,
+      "files": {
+        "Fola": "/audio/fola/sheep.wav",
+        "Daro": "/audio/daro/sheep.wav",
+        "Sola": "/audio/sola/sheep.wav",
+        "Cruz": "/audio/cruz/sheep.wav",
+        "Milo": "/audio/milo/sheep.wav"
+      }
+    },
+    {
+      "id": "hem",
+      "word": "Hem",
+      "order": 37,
+      "files": {
+        "Fola": "/audio/fola/hem.wav",
+        "Daro": "/audio/daro/hem.wav",
+        "Sola": "/audio/sola/hem.wav",
+        "Cruz": "/audio/cruz/hem.wav",
+        "Milo": "/audio/milo/hem.wav"
+      }
+    },
+    {
+      "id": "rid",
+      "word": "Rid",
+      "order": 38,
+      "files": {
+        "Fola": "/audio/fola/rid.wav",
+        "Daro": "/audio/daro/rid.wav",
+        "Sola": "/audio/sola/rid.wav",
+        "Cruz": "/audio/cruz/rid.wav",
+        "Milo": "/audio/milo/rid.wav"
+      }
+    },
+    {
+      "id": "full",
+      "word": "Full",
+      "order": 39,
+      "files": {
+        "Fola": "/audio/fola/full.wav",
+        "Daro": "/audio/daro/full.wav",
+        "Sola": "/audio/sola/full.wav",
+        "Cruz": "/audio/cruz/full.wav",
+        "Milo": "/audio/milo/full.wav"
+      }
+    },
+    {
+      "id": "mat",
+      "word": "Mat",
+      "order": 40,
+      "files": {
+        "Fola": "/audio/fola/mat.wav",
+        "Daro": "/audio/daro/mat.wav",
+        "Sola": "/audio/sola/mat.wav",
+        "Cruz": "/audio/cruz/mat.wav",
+        "Milo": "/audio/milo/mat.wav"
+      }
+    },
+    {
+      "id": "pull",
+      "word": "Pull",
+      "order": 41,
+      "files": {
+        "Fola": "/audio/fola/pull.wav",
+        "Daro": "/audio/daro/pull.wav",
+        "Sola": "/audio/sola/pull.wav",
+        "Cruz": "/audio/cruz/pull.wav",
+        "Milo": "/audio/milo/pull.wav"
+      }
+    },
+    {
+      "id": "heat",
+      "word": "Heat",
+      "order": 42,
+      "files": {
+        "Fola": "/audio/fola/heat.wav",
+        "Daro": "/audio/daro/heat.wav",
+        "Sola": "/audio/sola/heat.wav",
+        "Cruz": "/audio/cruz/heat.wav",
+        "Milo": "/audio/milo/heat.wav"
+      }
+    },
+    {
+      "id": "ruck",
+      "word": "Ruck",
+      "order": 43,
+      "files": {
+        "Fola": "/audio/fola/ruck.wav",
+        "Daro": "/audio/daro/ruck.wav",
+        "Sola": "/audio/sola/ruck.wav",
+        "Cruz": "/audio/cruz/ruck.wav",
+        "Milo": "/audio/milo/ruck.wav"
+      }
+    },
+    {
+      "id": "sad",
+      "word": "Sad",
+      "order": 44,
+      "files": {
+        "Fola": "/audio/fola/sad.wav",
+        "Daro": "/audio/daro/sad.wav",
+        "Sola": "/audio/sola/sad.wav",
+        "Cruz": "/audio/cruz/sad.wav",
+        "Milo": "/audio/milo/sad.wav"
+      }
+    },
+    {
+      "id": "bin",
+      "word": "Bin",
+      "order": 45,
+      "files": {
+        "Fola": "/audio/fola/bin.wav",
+        "Daro": "/audio/daro/bin.wav",
+        "Sola": "/audio/sola/bin.wav",
+        "Cruz": "/audio/cruz/bin.wav",
+        "Milo": "/audio/milo/bin.wav"
+      }
+    },
+    {
+      "id": "sin",
+      "word": "Sin",
+      "order": 46,
+      "files": {
+        "Fola": "/audio/fola/sin.wav",
+        "Daro": "/audio/daro/sin.wav",
+        "Sola": "/audio/sola/sin.wav",
+        "Cruz": "/audio/cruz/sin.wav",
+        "Milo": "/audio/milo/sin.wav"
+      }
+    },
+    {
+      "id": "hood",
+      "word": "Hood",
+      "order": 47,
+      "files": {
+        "Fola": "/audio/fola/hood.wav",
+        "Daro": "/audio/daro/hood.wav",
+        "Sola": "/audio/sola/hood.wav",
+        "Cruz": "/audio/cruz/hood.wav",
+        "Milo": "/audio/milo/hood.wav"
+      }
+    },
+    {
+      "id": "met",
+      "word": "Met",
+      "order": 48,
+      "files": {
+        "Fola": "/audio/fola/met.wav",
+        "Daro": "/audio/daro/met.wav",
+        "Sola": "/audio/sola/met.wav",
+        "Cruz": "/audio/cruz/met.wav",
+        "Milo": "/audio/milo/met.wav"
+      }
+    },
+    {
+      "id": "lend",
+      "word": "Lend",
+      "order": 49,
+      "files": {
+        "Fola": "/audio/fola/lend.wav",
+        "Daro": "/audio/daro/lend.wav",
+        "Sola": "/audio/sola/lend.wav",
+        "Cruz": "/audio/cruz/lend.wav",
+        "Milo": "/audio/milo/lend.wav"
+      }
+    },
+    {
+      "id": "bit",
+      "word": "Bit",
+      "order": 50,
+      "files": {
+        "Fola": "/audio/fola/bit.wav",
+        "Daro": "/audio/daro/bit.wav",
+        "Sola": "/audio/sola/bit.wav",
+        "Cruz": "/audio/cruz/bit.wav",
+        "Milo": "/audio/milo/bit.wav"
+      }
+    },
+    {
+      "id": "shut",
+      "word": "Shut",
+      "order": 51,
+      "files": {
+        "Fola": "/audio/fola/shut.wav",
+        "Daro": "/audio/daro/shut.wav",
+        "Sola": "/audio/sola/shut.wav",
+        "Cruz": "/audio/cruz/shut.wav",
+        "Milo": "/audio/milo/shut.wav"
+      }
+    },
+    {
+      "id": "sat",
+      "word": "Sat",
+      "order": 52,
+      "files": {
+        "Fola": "/audio/fola/sat.wav",
+        "Daro": "/audio/daro/sat.wav",
+        "Sola": "/audio/sola/sat.wav",
+        "Cruz": "/audio/cruz/sat.wav",
+        "Milo": "/audio/milo/sat.wav"
+      }
+    },
+    {
+      "id": "teen",
+      "word": "Teen",
+      "order": 53,
+      "files": {
+        "Fola": "/audio/fola/teen.wav",
+        "Daro": "/audio/daro/teen.wav",
+        "Sola": "/audio/sola/teen.wav",
+        "Cruz": "/audio/cruz/teen.wav",
+        "Milo": "/audio/milo/teen.wav"
+      }
+    },
+    {
+      "id": "pool",
+      "word": "Pool",
+      "order": 54,
+      "files": {
+        "Fola": "/audio/fola/pool.wav",
+        "Daro": "/audio/daro/pool.wav",
+        "Sola": "/audio/sola/pool.wav",
+        "Cruz": "/audio/cruz/pool.wav",
+        "Milo": "/audio/milo/pool.wav"
+      }
+    },
+    {
+      "id": "pet",
+      "word": "Pet",
+      "order": 55,
+      "files": {
+        "Fola": "/audio/fola/pet.wav",
+        "Daro": "/audio/daro/pet.wav",
+        "Sola": "/audio/sola/pet.wav",
+        "Cruz": "/audio/cruz/pet.wav",
+        "Milo": "/audio/milo/pet.wav"
+      }
+    },
+    {
+      "id": "stood",
+      "word": "Stood",
+      "order": 56,
+      "files": {
+        "Fola": "/audio/fola/stood.wav",
+        "Daro": "/audio/daro/stood.wav",
+        "Sola": "/audio/sola/stood.wav",
+        "Cruz": "/audio/cruz/stood.wav",
+        "Milo": "/audio/milo/stood.wav"
+      }
+    },
+    {
+      "id": "sit",
+      "word": "Sit",
+      "order": 57,
+      "files": {
+        "Fola": "/audio/fola/sit.wav",
+        "Daro": "/audio/daro/sit.wav",
+        "Sola": "/audio/sola/sit.wav",
+        "Cruz": "/audio/cruz/sit.wav",
+        "Milo": "/audio/milo/sit.wav"
+      }
+    },
+    {
+      "id": "dead",
+      "word": "Dead",
+      "order": 58,
+      "files": {
+        "Fola": "/audio/fola/dead.wav",
+        "Daro": "/audio/daro/dead.wav",
+        "Sola": "/audio/sola/dead.wav",
+        "Cruz": "/audio/cruz/dead.wav",
+        "Milo": "/audio/milo/dead.wav"
+      }
+    },
+    {
+      "id": "look",
+      "word": "Look",
+      "order": 59,
+      "files": {
+        "Fola": "/audio/fola/look.wav",
+        "Daro": "/audio/daro/look.wav",
+        "Sola": "/audio/sola/look.wav",
+        "Cruz": "/audio/cruz/look.wav",
+        "Milo": "/audio/milo/look.wav"
+      }
+    },
+    {
+      "id": "lip",
+      "word": "Lip",
+      "order": 60,
+      "files": {
+        "Fola": "/audio/fola/lip.wav",
+        "Daro": "/audio/daro/lip.wav",
+        "Sola": "/audio/sola/lip.wav",
+        "Cruz": "/audio/cruz/lip.wav",
+        "Milo": "/audio/milo/lip.wav"
+      }
+    },
+    {
+      "id": "man",
+      "word": "Man",
+      "order": 61,
+      "files": {
+        "Fola": "/audio/fola/man.wav",
+        "Daro": "/audio/daro/man.wav",
+        "Sola": "/audio/sola/man.wav",
+        "Cruz": "/audio/cruz/man.wav",
+        "Milo": "/audio/milo/man.wav"
+      }
+    },
+    {
+      "id": "ship",
+      "word": "Ship",
+      "order": 62,
+      "files": {
+        "Fola": "/audio/fola/ship.wav",
+        "Daro": "/audio/daro/ship.wav",
+        "Sola": "/audio/sola/ship.wav",
+        "Cruz": "/audio/cruz/ship.wav",
+        "Milo": "/audio/milo/ship.wav"
+      }
+    },
+    {
+      "id": "rut",
+      "word": "Rut",
+      "order": 63,
+      "files": {
+        "Fola": "/audio/fola/rut.wav",
+        "Daro": "/audio/daro/rut.wav",
+        "Sola": "/audio/sola/rut.wav",
+        "Cruz": "/audio/cruz/rut.wav",
+        "Milo": "/audio/milo/rut.wav"
+      }
+    },
+    {
+      "id": "put",
+      "word": "Put",
+      "order": 64,
+      "files": {
+        "Fola": "/audio/fola/put.wav",
+        "Daro": "/audio/daro/put.wav",
+        "Sola": "/audio/sola/put.wav",
+        "Cruz": "/audio/cruz/put.wav",
+        "Milo": "/audio/milo/put.wav"
+      }
+    },
+    {
+      "id": "had",
+      "word": "Had",
+      "order": 65,
+      "files": {
+        "Fola": "/audio/fola/had.wav",
+        "Daro": "/audio/daro/had.wav",
+        "Sola": "/audio/sola/had.wav",
+        "Cruz": "/audio/cruz/had.wav",
+        "Milo": "/audio/milo/had.wav"
+      }
+    },
+    {
+      "id": "leap",
+      "word": "Leap",
+      "order": 66,
+      "files": {
+        "Fola": "/audio/fola/leap.wav",
+        "Daro": "/audio/daro/leap.wav",
+        "Sola": "/audio/sola/leap.wav",
+        "Cruz": "/audio/cruz/leap.wav",
+        "Milo": "/audio/milo/leap.wav"
+      }
+    },
+    {
+      "id": "luke",
+      "word": "Luke",
+      "order": 67,
+      "files": {
+        "Fola": "/audio/fola/luke.wav",
+        "Daro": "/audio/daro/luke.wav",
+        "Sola": "/audio/sola/luke.wav",
+        "Cruz": "/audio/cruz/luke.wav",
+        "Milo": "/audio/milo/luke.wav"
+      }
+    },
+    {
+      "id": "pack",
+      "word": "Pack",
+      "order": 68,
+      "files": {
+        "Fola": "/audio/fola/pack.wav",
+        "Daro": "/audio/daro/pack.wav",
+        "Sola": "/audio/sola/pack.wav",
+        "Cruz": "/audio/cruz/pack.wav",
+        "Milo": "/audio/milo/pack.wav"
+      }
+    },
+    {
+      "id": "pick",
+      "word": "Pick",
+      "order": 69,
+      "files": {
+        "Fola": "/audio/fola/pick.wav",
+        "Daro": "/audio/daro/pick.wav",
+        "Sola": "/audio/sola/pick.wav",
+        "Cruz": "/audio/cruz/pick.wav",
+        "Milo": "/audio/milo/pick.wav"
+      }
+    },
+    {
+      "id": "pan",
+      "word": "Pan",
+      "order": 70,
+      "files": {
+        "Fola": "/audio/fola/pan.wav",
+        "Daro": "/audio/daro/pan.wav",
+        "Sola": "/audio/sola/pan.wav",
+        "Cruz": "/audio/cruz/pan.wav",
+        "Milo": "/audio/milo/pan.wav"
+      }
+    },
+    {
+      "id": "bead",
+      "word": "Bead",
+      "order": 71,
+      "files": {
+        "Fola": "/audio/fola/bead.wav",
+        "Daro": "/audio/daro/bead.wav",
+        "Sola": "/audio/sola/bead.wav",
+        "Cruz": "/audio/cruz/bead.wav",
+        "Milo": "/audio/milo/bead.wav"
+      }
+    },
+    {
+      "id": "book",
+      "word": "Book",
+      "order": 72,
+      "files": {
+        "Fola": "/audio/fola/book.wav",
+        "Daro": "/audio/daro/book.wav",
+        "Sola": "/audio/sola/book.wav",
+        "Cruz": "/audio/cruz/book.wav",
+        "Milo": "/audio/milo/book.wav"
+      }
+    },
+    {
+      "id": "leave",
+      "word": "Leave",
+      "order": 73,
+      "files": {
+        "Fola": "/audio/fola/leave.wav",
+        "Daro": "/audio/daro/leave.wav",
+        "Sola": "/audio/sola/leave.wav",
+        "Cruz": "/audio/cruz/leave.wav",
+        "Milo": "/audio/milo/leave.wav"
+      }
+    },
+    {
+      "id": "mud",
+      "word": "Mud",
+      "order": 74,
+      "files": {
+        "Fola": "/audio/fola/mud.wav",
+        "Daro": "/audio/daro/mud.wav",
+        "Sola": "/audio/sola/mud.wav",
+        "Cruz": "/audio/cruz/mud.wav",
+        "Milo": "/audio/milo/mud.wav"
+      }
+    },
+    {
+      "id": "dad",
+      "word": "Dad",
+      "order": 75,
+      "files": {
+        "Fola": "/audio/fola/dad.wav",
+        "Daro": "/audio/daro/dad.wav",
+        "Sola": "/audio/sola/dad.wav",
+        "Cruz": "/audio/cruz/dad.wav",
+        "Milo": "/audio/milo/dad.wav"
+      }
+    },
+    {
+      "id": "land",
+      "word": "Land",
+      "order": 76,
+      "files": {
+        "Fola": "/audio/fola/land.wav",
+        "Daro": "/audio/daro/land.wav",
+        "Sola": "/audio/sola/land.wav",
+        "Cruz": "/audio/cruz/land.wav",
+        "Milo": "/audio/milo/land.wav"
+      }
+    },
+    {
+      "id": "tuck",
+      "word": "Tuck",
+      "order": 77,
+      "files": {
+        "Fola": "/audio/fola/tuck.wav",
+        "Daro": "/audio/daro/tuck.wav",
+        "Sola": "/audio/sola/tuck.wav",
+        "Cruz": "/audio/cruz/tuck.wav",
+        "Milo": "/audio/milo/tuck.wav"
+      }
+    },
+    {
+      "id": "deed",
+      "word": "Deed",
+      "order": 78,
+      "files": {
+        "Fola": "/audio/fola/deed.wav",
+        "Daro": "/audio/daro/deed.wav",
+        "Sola": "/audio/sola/deed.wav",
+        "Cruz": "/audio/cruz/deed.wav",
+        "Milo": "/audio/milo/deed.wav"
+      }
+    },
+    {
+      "id": "beat",
+      "word": "Beat",
+      "order": 79,
+      "files": {
+        "Fola": "/audio/fola/beat.wav",
+        "Daro": "/audio/daro/beat.wav",
+        "Sola": "/audio/sola/beat.wav",
+        "Cruz": "/audio/cruz/beat.wav",
+        "Milo": "/audio/milo/beat.wav"
+      }
+    },
+    {
+      "id": "hoot",
+      "word": "Hoot",
+      "order": 80,
+      "files": {
+        "Fola": "/audio/fola/hoot.wav",
+        "Daro": "/audio/daro/hoot.wav",
+        "Sola": "/audio/sola/hoot.wav",
+        "Cruz": "/audio/cruz/hoot.wav",
+        "Milo": "/audio/milo/hoot.wav"
+      }
+    },
+    {
+      "id": "ham",
+      "word": "Ham",
+      "order": 81,
+      "files": {
+        "Fola": "/audio/fola/ham.wav",
+        "Daro": "/audio/daro/ham.wav",
+        "Sola": "/audio/sola/ham.wav",
+        "Cruz": "/audio/cruz/ham.wav",
+        "Milo": "/audio/milo/ham.wav"
+      }
+    },
+    {
+      "id": "beg",
+      "word": "Beg",
+      "order": 82,
+      "files": {
+        "Fola": "/audio/fola/beg.wav",
+        "Daro": "/audio/daro/beg.wav",
+        "Sola": "/audio/sola/beg.wav",
+        "Cruz": "/audio/cruz/beg.wav",
+        "Milo": "/audio/milo/beg.wav"
+      }
+    },
+    {
+      "id": "hit",
+      "word": "Hit",
+      "order": 83,
+      "files": {
+        "Fola": "/audio/fola/hit.wav",
+        "Daro": "/audio/daro/hit.wav",
+        "Sola": "/audio/sola/hit.wav",
+        "Cruz": "/audio/cruz/hit.wav",
+        "Milo": "/audio/milo/hit.wav"
+      }
+    },
+    {
+      "id": "root",
+      "word": "Root",
+      "order": 84,
+      "files": {
+        "Fola": "/audio/fola/root.wav",
+        "Daro": "/audio/daro/root.wav",
+        "Sola": "/audio/sola/root.wav",
+        "Cruz": "/audio/cruz/root.wav",
+        "Milo": "/audio/milo/root.wav"
+      }
+    },
+    {
+      "id": "live",
+      "word": "Live",
+      "order": 85,
+      "files": {
+        "Fola": "/audio/fola/live.wav",
+        "Daro": "/audio/daro/live.wav",
+        "Sola": "/audio/sola/live.wav",
+        "Cruz": "/audio/cruz/live.wav",
+        "Milo": "/audio/milo/live.wav"
+      }
+    },
+    {
+      "id": "food",
+      "word": "Food",
+      "order": 86,
+      "files": {
+        "Fola": "/audio/fola/food.wav",
+        "Daro": "/audio/daro/food.wav",
+        "Sola": "/audio/sola/food.wav",
+        "Cruz": "/audio/cruz/food.wav",
+        "Milo": "/audio/milo/food.wav"
+      }
+    },
+    {
+      "id": "said",
+      "word": "Said",
+      "order": 87,
+      "files": {
+        "Fola": "/audio/fola/said.wav",
+        "Daro": "/audio/daro/said.wav",
+        "Sola": "/audio/sola/said.wav",
+        "Cruz": "/audio/cruz/said.wav",
+        "Milo": "/audio/milo/said.wav"
+      }
+    },
+    {
+      "id": "seen",
+      "word": "Seen",
+      "order": 88,
+      "files": {
+        "Fola": "/audio/fola/seen.wav",
+        "Daro": "/audio/daro/seen.wav",
+        "Sola": "/audio/sola/seen.wav",
+        "Cruz": "/audio/cruz/seen.wav",
+        "Milo": "/audio/milo/seen.wav"
+      }
+    },
+    {
+      "id": "head",
+      "word": "Head",
+      "order": 89,
+      "files": {
+        "Fola": "/audio/fola/head.wav",
+        "Daro": "/audio/daro/head.wav",
+        "Sola": "/audio/sola/head.wav",
+        "Cruz": "/audio/cruz/head.wav",
+        "Milo": "/audio/milo/head.wav"
+      }
+    },
+    {
+      "id": "fool",
+      "word": "Fool",
+      "order": 90,
+      "files": {
+        "Fola": "/audio/fola/fool.wav",
+        "Daro": "/audio/daro/fool.wav",
+        "Sola": "/audio/sola/fool.wav",
+        "Cruz": "/audio/cruz/fool.wav",
+        "Milo": "/audio/milo/fool.wav"
+      }
+    },
+    {
+      "id": "rot",
+      "word": "Rot",
+      "order": 91,
+      "files": {
+        "Fola": "/audio/fola/rot.wav",
+        "Daro": "/audio/daro/rot.wav",
+        "Sola": "/audio/sola/rot.wav",
+        "Cruz": "/audio/cruz/rot.wav",
+        "Milo": "/audio/milo/rot.wav"
+      }
+    },
+    {
+      "id": "pot",
+      "word": "Pot",
+      "order": 92,
+      "files": {
+        "Fola": "/audio/fola/pot.wav",
+        "Daro": "/audio/daro/pot.wav",
+        "Sola": "/audio/sola/pot.wav",
+        "Cruz": "/audio/cruz/pot.wav",
+        "Milo": "/audio/milo/pot.wav"
+      }
+    },
+    {
+      "id": "load",
+      "word": "Load",
+      "order": 93,
+      "files": {
+        "Fola": "/audio/fola/load.wav",
+        "Daro": "/audio/daro/load.wav",
+        "Sola": "/audio/sola/load.wav",
+        "Cruz": "/audio/cruz/load.wav",
+        "Milo": "/audio/milo/load.wav"
+      }
+    },
+    {
+      "id": "lob",
+      "word": "Lob",
+      "order": 94,
+      "files": {
+        "Fola": "/audio/fola/lob.wav",
+        "Daro": "/audio/daro/lob.wav",
+        "Sola": "/audio/sola/lob.wav",
+        "Cruz": "/audio/cruz/lob.wav",
+        "Milo": "/audio/milo/lob.wav"
+      }
+    },
+    {
+      "id": "rote",
+      "word": "Rote",
+      "order": 95,
+      "files": {
+        "Fola": "/audio/fola/rote.wav",
+        "Daro": "/audio/daro/rote.wav",
+        "Sola": "/audio/sola/rote.wav",
+        "Cruz": "/audio/cruz/rote.wav",
+        "Milo": "/audio/milo/rote.wav"
+      }
+    },
+    {
+      "id": "boat",
+      "word": "Boat",
+      "order": 96,
+      "files": {
+        "Fola": "/audio/fola/boat.wav",
+        "Daro": "/audio/daro/boat.wav",
+        "Sola": "/audio/sola/boat.wav",
+        "Cruz": "/audio/cruz/boat.wav",
+        "Milo": "/audio/milo/boat.wav"
+      }
+    },
+    {
+      "id": "cod",
+      "word": "Cod",
+      "order": 97,
+      "files": {
+        "Fola": "/audio/fola/cod.wav",
+        "Daro": "/audio/daro/cod.wav",
+        "Sola": "/audio/sola/cod.wav",
+        "Cruz": "/audio/cruz/cod.wav",
+        "Milo": "/audio/milo/cod.wav"
+      }
+    },
+    {
+      "id": "rob",
+      "word": "Rob",
+      "order": 98,
+      "files": {
+        "Fola": "/audio/fola/rob.wav",
+        "Daro": "/audio/daro/rob.wav",
+        "Sola": "/audio/sola/rob.wav",
+        "Cruz": "/audio/cruz/rob.wav",
+        "Milo": "/audio/milo/rob.wav"
+      }
+    },
+    {
+      "id": "bot",
+      "word": "Bot",
+      "order": 99,
+      "files": {
+        "Fola": "/audio/fola/bot.wav",
+        "Daro": "/audio/daro/bot.wav",
+        "Sola": "/audio/sola/bot.wav",
+        "Cruz": "/audio/cruz/bot.wav",
+        "Milo": "/audio/milo/bot.wav"
+      }
+    },
+    {
+      "id": "not",
+      "word": "Not",
+      "order": 100,
+      "files": {
+        "Fola": "/audio/fola/not.wav",
+        "Daro": "/audio/daro/not.wav",
+        "Sola": "/audio/sola/not.wav",
+        "Cruz": "/audio/cruz/not.wav",
+        "Milo": "/audio/milo/not.wav"
+      }
+    },
+    {
+      "id": "coat",
+      "word": "Coat",
+      "order": 101,
+      "files": {
+        "Fola": "/audio/fola/coat.wav",
+        "Daro": "/audio/daro/coat.wav",
+        "Sola": "/audio/sola/coat.wav",
+        "Cruz": "/audio/cruz/coat.wav",
+        "Milo": "/audio/milo/coat.wav"
+      }
+    },
+    {
+      "id": "pop",
+      "word": "Pop",
+      "order": 102,
+      "files": {
+        "Fola": "/audio/fola/pop.wav",
+        "Daro": "/audio/daro/pop.wav",
+        "Sola": "/audio/sola/pop.wav",
+        "Cruz": "/audio/cruz/pop.wav",
+        "Milo": "/audio/milo/pop.wav"
+      }
+    },
+    {
+      "id": "cot",
+      "word": "Cot",
+      "order": 103,
+      "files": {
+        "Fola": "/audio/fola/cot.wav",
+        "Daro": "/audio/daro/cot.wav",
+        "Sola": "/audio/sola/cot.wav",
+        "Cruz": "/audio/cruz/cot.wav",
+        "Milo": "/audio/milo/cot.wav"
+      }
+    },
+    {
+      "id": "hop",
+      "word": "Hop",
+      "order": 104,
+      "files": {
+        "Fola": "/audio/fola/hop.wav",
+        "Daro": "/audio/daro/hop.wav",
+        "Sola": "/audio/sola/hop.wav",
+        "Cruz": "/audio/cruz/hop.wav",
+        "Milo": "/audio/milo/hop.wav"
+      }
+    },
+    {
+      "id": "rod",
+      "word": "Rod",
+      "order": 105,
+      "files": {
+        "Fola": "/audio/fola/rod.wav",
+        "Daro": "/audio/daro/rod.wav",
+        "Sola": "/audio/sola/rod.wav",
+        "Cruz": "/audio/cruz/rod.wav",
+        "Milo": "/audio/milo/rod.wav"
+      }
+    }
+  ]
+}
